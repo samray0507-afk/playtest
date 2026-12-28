@@ -138,7 +138,7 @@
   }
   async function decryptJsonFile(url, code) {
     if (!window.crypto || !window.crypto.subtle) {
-      throw new Error('Secure WebCrypto unavailable. Open this portal over https:// (HTTPS) or localhost.');
+      throw new Error('Secure WebCrypto unavailable. Open this portal over https:// (Netlify) or localhost.');
     }
     const resp = await fetch(url, { cache: 'no-store' });
     if (!resp.ok) throw new Error('Could not load encrypted bundle (' + resp.status + ').');
